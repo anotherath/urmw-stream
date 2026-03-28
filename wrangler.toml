@@ -1,0 +1,8 @@
+name = "urmw-stream"
+main = "src/index.js"
+compatibility_date = "2024-03-28"
+
+[vars]
+# You can add non-sensitive environment variables here.
+# For sensitive ones like BOT_TOKEN, use `wrangler secret put BOT_TOKEN`
+# or a .dev.vars file for local development.
